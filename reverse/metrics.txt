@@ -1,0 +1,6 @@
+stock 34 58.32077036052942 9386 160.93751749123493 {'0': 23190.0} 0 0
+fix 36 58.5169910537079 9167 156.65535487951473 {'0': 23191.0} 0 0
+both 35 59.044945494271815 9287 157.28696033602012 {'0': 24463.0} 0 0
+stock fix only A / only B / steps differ 1 3 17
+stock both only A / only B / steps differ 1 2 15
+both fix only A / only B / steps differ 0 1 16

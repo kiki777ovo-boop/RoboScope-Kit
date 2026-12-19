@@ -1,0 +1,2 @@
+. ./env
+export SIM=$ROOT/sim MUJOCO_GL=egl PYOPENGL_PLATFORM=egl

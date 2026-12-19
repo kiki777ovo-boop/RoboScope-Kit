@@ -1,0 +1,48 @@
+--- stock
++++ direct
+@@ -30,7 +30,6 @@
+ from __future__ import annotations
+ 
+ import os
+-from concurrent.futures import ThreadPoolExecutor
+ from typing import Any
+ 
+ import numpy as np
+@@ -93,10 +92,9 @@
+     def __init__(self) -> None:
+         self.policy = None
+         self._rng: dict[str, tuple[Any, Any]] = {}
+-        self._model_thread = ThreadPoolExecutor(max_workers=1, thread_name_prefix="xvla-model")
+ 
+     def load(self, context: SessionContext) -> PolicyCapabilities:
+-        return self._model_thread.submit(self._load, context).result()
++        return self._load(context)
+ 
+     def _load(self, context: SessionContext) -> PolicyCapabilities:
+         import torch  # noqa: PLC0415
+@@ -146,7 +144,7 @@
+         )
+ 
+     def reset(self, context: EpisodeContext) -> None:
+-        self._model_thread.submit(self._reset, context).result()
++        self._reset(context)
+ 
+     def _reset(self, context: EpisodeContext) -> None:
+         import torch  # noqa: PLC0415
+@@ -162,7 +160,7 @@
+         self._rng.pop(episode_id, None)
+ 
+     def act(self, observation: Observation) -> ActionChunk:
+-        return self._model_thread.submit(self._act, observation).result()
++        return self._act(observation)
+ 
+     def _act(self, observation: Observation) -> ActionChunk:
+         import torch  # noqa: PLC0415
+@@ -194,7 +192,6 @@
+     def unload(self) -> None:
+         self.policy = None
+         self._rng.clear()
+-        self._model_thread.shutdown()
+ 
+ 
+ def normalize_declared_image_views(policy: Any) -> None:

@@ -1,0 +1,6 @@
+set -eu
+lab=$(cd "$(dirname "$0")" && pwd)
+cd "$lab/.."
+. ./xenv
+export OMP_NUM_THREADS=2 TOKENIZERS_PARALLELISM=false
+exec "$ROOT/xv/bin/python" "$lab/$1.py"

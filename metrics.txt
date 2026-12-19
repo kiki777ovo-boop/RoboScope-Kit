@@ -1,0 +1,17 @@
+stock 34 65.79771472513676 9256 140.6735786898678 {'0': 23189.0} 0 0
+fix 36 60.05589054338634 9217 153.47370452098014 {'0': 23191.0} 0 0
+both 33 60.484030538238585 9348 154.55319225278984 {'0': 31379.0} 0 0
+stock fix only A / only B / steps differ 0 2 13
+stock both only A / only B / steps differ 1 0 21
+both fix only A / only B / steps differ 0 3 20
+raw 20 [5316.33 5295.42 5315.95] P50/P95 [5315.95 5340.02] threads [22, 22, 22]
+fix 20 [90.32 91.47 91.39] P50/P95 [91.39 94.23] threads [1, 1, 1]
+stock 20 [90.54 92.81 90.72] P50/P95 [90.72 95.5 ] threads [1, 1, 1]
+both 20 [90.68 93.22 91.25] P50/P95 [91.25 92.54] threads [1, 1, 1]
+stock 100 [90.1  91.02 90.6 ] P50/P95 [90.6 94.3] threads [1, 1, 1]
+both 100 [90.82 93.97 89.74] P50/P95 [90.82 94.17] threads [1, 1, 1]
+fix 100 [90.68 91.66 91.68] P50/P95 [91.66 94.65] threads [1, 1, 1]
+raw fix maxabs 0.0
+stock both maxabs 0.0
+stock fix maxabs 0.0
+both fix maxabs 0.0

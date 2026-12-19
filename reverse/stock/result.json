@@ -1,0 +1,67 @@
+{
+  "phase_timings": {
+    "policy_load_s": 81.13863350450993,
+    "runtime_prepare_s": 0.6704718060791492,
+    "evaluation_s": 58.32077036052942
+  },
+  "autotune": {
+    "k": 12,
+    "g": 4,
+    "mode": "fixed"
+  },
+  "result": {
+    "state": "complete",
+    "episodes": 60,
+    "successes": 34,
+    "failures": 26,
+    "total_steps": 9386,
+    "total_episodes": 60,
+    "success_rate": 0.5666666666666667,
+    "completed_items": 60,
+    "elapsed_s": 61.541908224113286,
+    "steps_per_s": 152.51395790035622,
+    "episodes_per_s": 0.9749453946325776,
+    "steady_steps_per_s": 197.41200561193878,
+    "steady_window": {
+      "steps_per_s": 197.41200561193878,
+      "workers": 12,
+      "measured_workers": 12,
+      "measured_items": 37,
+      "window_s": 29.796081869862974
+    }
+  },
+  "resources": {
+    "elapsed_s": 61.541908224113286,
+    "cpu": {
+      "cpu_cores": 10.736172911536656,
+      "throttle_time_ratio": 0.08800512295258839,
+      "throttle_period_ratio": 0.11201298701298701
+    },
+    "gpu": {
+      "mean_utilization": 0.7608181818181818,
+      "peak_memory_bytes": 24316477440.0,
+      "gpu_util_avg": {
+        "0": 76.08181818181818
+      },
+      "gpu_util_max": {
+        "0": 100.0
+      },
+      "gpu_mem_mib_max": {
+        "0": 23190.0
+      }
+    },
+    "gpu_samples": 110,
+    "host": {
+      "peak_memory_bytes": 29439352832,
+      "limit_bytes": 128849018880
+    }
+  },
+  "eval_mode": "strict",
+  "recovery": {
+    "worker_failures": [],
+    "oom_events": 0
+  },
+  "cuda_mps": {
+    "enabled": false
+  }
+}

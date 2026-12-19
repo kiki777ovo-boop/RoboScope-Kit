@@ -1,0 +1,53 @@
+{"phase": "server-starting", "type": "phase"}
+{"restarted_replicas": [], "reused_replicas": 0, "started_replicas": 4, "stopped_replicas": 0, "target_replicas": 4, "type": "inference-pool"}
+{"phase": "workers-starting", "type": "phase"}
+{"phase": "evaluation", "type": "phase"}
+{"completed_items": 0, "episodes": 0, "failures": 0, "state": "running", "success_rate": 0.0, "successes": 0, "total_episodes": 60, "total_steps": 0, "type": "progress"}
+{"completed_items": 1, "episodes": 1, "failures": 0, "state": "running", "success_rate": 1.0, "successes": 1, "total_episodes": 60, "total_steps": 77, "type": "progress"}
+{"completed_items": 2, "episodes": 2, "failures": 0, "state": "running", "success_rate": 1.0, "successes": 2, "total_episodes": 60, "total_steps": 157, "type": "progress"}
+{"completed_items": 5, "episodes": 5, "failures": 0, "state": "running", "success_rate": 1.0, "successes": 5, "total_episodes": 60, "total_steps": 477, "type": "progress"}
+{"completed_items": 6, "episodes": 6, "failures": 0, "state": "running", "success_rate": 1.0, "successes": 6, "total_episodes": 60, "total_steps": 645, "type": "progress"}
+{"completed_items": 9, "episodes": 9, "failures": 1, "state": "running", "success_rate": 0.8888888888888888, "successes": 8, "total_episodes": 60, "total_steps": 1145, "type": "progress"}
+{"completed_items": 10, "episodes": 10, "failures": 1, "state": "running", "success_rate": 0.9, "successes": 9, "total_episodes": 60, "total_steps": 1224, "type": "progress"}
+{"completed_items": 11, "episodes": 11, "failures": 2, "state": "running", "success_rate": 0.8181818181818182, "successes": 9, "total_episodes": 60, "total_steps": 1444, "type": "progress"}
+{"completed_items": 12, "episodes": 12, "failures": 3, "state": "running", "success_rate": 0.75, "successes": 9, "total_episodes": 60, "total_steps": 1664, "type": "progress"}
+{"completed_items": 13, "episodes": 13, "failures": 4, "state": "running", "success_rate": 0.6923076923076923, "successes": 9, "total_episodes": 60, "total_steps": 1884, "type": "progress"}
+{"completed_items": 14, "episodes": 14, "failures": 5, "state": "running", "success_rate": 0.6428571428571429, "successes": 9, "total_episodes": 60, "total_steps": 2104, "type": "progress"}
+{"completed_items": 16, "episodes": 16, "failures": 5, "state": "running", "success_rate": 0.6875, "successes": 11, "total_episodes": 60, "total_steps": 2304, "type": "progress"}
+{"completed_items": 17, "episodes": 17, "failures": 5, "state": "running", "success_rate": 0.7058823529411765, "successes": 12, "total_episodes": 60, "total_steps": 2424, "type": "progress"}
+{"completed_items": 18, "episodes": 18, "failures": 5, "state": "running", "success_rate": 0.7222222222222222, "successes": 13, "total_episodes": 60, "total_steps": 2503, "type": "progress"}
+{"completed_items": 19, "episodes": 19, "failures": 5, "state": "running", "success_rate": 0.7368421052631579, "successes": 14, "total_episodes": 60, "total_steps": 2582, "type": "progress"}
+{"completed_items": 20, "episodes": 20, "failures": 5, "state": "running", "success_rate": 0.75, "successes": 15, "total_episodes": 60, "total_steps": 2666, "type": "progress"}
+{"completed_items": 21, "episodes": 21, "failures": 5, "state": "running", "success_rate": 0.7619047619047619, "successes": 16, "total_episodes": 60, "total_steps": 2806, "type": "progress"}
+{"completed_items": 22, "episodes": 22, "failures": 5, "state": "running", "success_rate": 0.7727272727272727, "successes": 17, "total_episodes": 60, "total_steps": 2940, "type": "progress"}
+{"completed_items": 23, "episodes": 23, "failures": 5, "state": "running", "success_rate": 0.782608695652174, "successes": 18, "total_episodes": 60, "total_steps": 3039, "type": "progress"}
+{"completed_items": 24, "episodes": 24, "failures": 5, "state": "running", "success_rate": 0.7916666666666666, "successes": 19, "total_episodes": 60, "total_steps": 3142, "type": "progress"}
+{"completed_items": 25, "episodes": 25, "failures": 5, "state": "running", "success_rate": 0.8, "successes": 20, "total_episodes": 60, "total_steps": 3262, "type": "progress"}
+{"completed_items": 26, "episodes": 26, "failures": 6, "state": "running", "success_rate": 0.7692307692307693, "successes": 20, "total_episodes": 60, "total_steps": 3482, "type": "progress"}
+{"completed_items": 27, "episodes": 27, "failures": 7, "state": "running", "success_rate": 0.7407407407407407, "successes": 20, "total_episodes": 60, "total_steps": 3702, "type": "progress"}
+{"completed_items": 29, "episodes": 29, "failures": 7, "state": "running", "success_rate": 0.7586206896551724, "successes": 22, "total_episodes": 60, "total_steps": 3862, "type": "progress"}
+{"completed_items": 31, "episodes": 31, "failures": 9, "state": "running", "success_rate": 0.7096774193548387, "successes": 22, "total_episodes": 60, "total_steps": 4302, "type": "progress"}
+{"completed_items": 32, "episodes": 32, "failures": 9, "state": "running", "success_rate": 0.71875, "successes": 23, "total_episodes": 60, "total_steps": 4423, "type": "progress"}
+{"completed_items": 34, "episodes": 34, "failures": 9, "state": "running", "success_rate": 0.7352941176470589, "successes": 25, "total_episodes": 60, "total_steps": 4625, "type": "progress"}
+{"completed_items": 35, "episodes": 35, "failures": 9, "state": "running", "success_rate": 0.7428571428571429, "successes": 26, "total_episodes": 60, "total_steps": 4826, "type": "progress"}
+{"completed_items": 36, "episodes": 36, "failures": 9, "state": "running", "success_rate": 0.75, "successes": 27, "total_episodes": 60, "total_steps": 4907, "type": "progress"}
+{"completed_items": 38, "episodes": 38, "failures": 9, "state": "running", "success_rate": 0.7631578947368421, "successes": 29, "total_episodes": 60, "total_steps": 5104, "type": "progress"}
+{"completed_items": 39, "episodes": 39, "failures": 10, "state": "running", "success_rate": 0.7435897435897436, "successes": 29, "total_episodes": 60, "total_steps": 5324, "type": "progress"}
+{"completed_items": 40, "episodes": 40, "failures": 10, "state": "running", "success_rate": 0.75, "successes": 30, "total_episodes": 60, "total_steps": 5443, "type": "progress"}
+{"completed_items": 41, "episodes": 41, "failures": 11, "state": "running", "success_rate": 0.7317073170731707, "successes": 30, "total_episodes": 60, "total_steps": 5663, "type": "progress"}
+{"completed_items": 44, "episodes": 44, "failures": 12, "state": "running", "success_rate": 0.7272727272727273, "successes": 32, "total_episodes": 60, "total_steps": 6091, "type": "progress"}
+{"completed_items": 46, "episodes": 46, "failures": 14, "state": "running", "success_rate": 0.6956521739130435, "successes": 32, "total_episodes": 60, "total_steps": 6531, "type": "progress"}
+{"completed_items": 47, "episodes": 47, "failures": 14, "state": "running", "success_rate": 0.7021276595744681, "successes": 33, "total_episodes": 60, "total_steps": 6652, "type": "progress"}
+{"completed_items": 48, "episodes": 48, "failures": 14, "state": "running", "success_rate": 0.7083333333333334, "successes": 34, "total_episodes": 60, "total_steps": 6753, "type": "progress"}
+{"completed_items": 49, "episodes": 49, "failures": 15, "state": "running", "success_rate": 0.6938775510204082, "successes": 34, "total_episodes": 60, "total_steps": 6973, "type": "progress"}
+{"completed_items": 50, "episodes": 50, "failures": 15, "state": "running", "success_rate": 0.7, "successes": 35, "total_episodes": 60, "total_steps": 7094, "type": "progress"}
+{"completed_items": 51, "episodes": 51, "failures": 16, "state": "running", "success_rate": 0.6862745098039216, "successes": 35, "total_episodes": 60, "total_steps": 7314, "type": "progress"}
+{"completed_items": 52, "episodes": 52, "failures": 17, "state": "running", "success_rate": 0.6730769230769231, "successes": 35, "total_episodes": 60, "total_steps": 7534, "type": "progress"}
+{"completed_items": 53, "episodes": 53, "failures": 18, "state": "running", "success_rate": 0.660377358490566, "successes": 35, "total_episodes": 60, "total_steps": 7754, "type": "progress"}
+{"completed_items": 54, "episodes": 54, "failures": 19, "state": "running", "success_rate": 0.6481481481481481, "successes": 35, "total_episodes": 60, "total_steps": 7974, "type": "progress"}
+{"completed_items": 56, "episodes": 56, "failures": 21, "state": "running", "success_rate": 0.625, "successes": 35, "total_episodes": 60, "total_steps": 8414, "type": "progress"}
+{"completed_items": 57, "episodes": 57, "failures": 22, "state": "running", "success_rate": 0.6140350877192983, "successes": 35, "total_episodes": 60, "total_steps": 8634, "type": "progress"}
+{"completed_items": 58, "episodes": 58, "failures": 23, "state": "running", "success_rate": 0.603448275862069, "successes": 35, "total_episodes": 60, "total_steps": 8854, "type": "progress"}
+{"completed_items": 59, "episodes": 59, "failures": 23, "state": "running", "success_rate": 0.6101694915254238, "successes": 36, "total_episodes": 60, "total_steps": 8997, "type": "progress"}
+{"completed_items": 60, "episodes": 60, "failures": 24, "state": "complete", "success_rate": 0.6, "successes": 36, "total_episodes": 60, "total_steps": 9217, "type": "progress"}
+{"completed_items": 60, "elapsed_s": 63.72027264814824, "episodes": 60, "episodes_per_s": 0.9416155566582254, "failures": 24, "state": "complete", "steady_steps_per_s": 187.2618557180164, "steady_window": {"measured_items": 37, "measured_workers": 12, "steps_per_s": 187.2618557180164, "window_s": 28.895990322344005, "workers": 12}, "steps_per_s": 144.64784309531439, "success_rate": 0.6, "successes": 36, "total_episodes": 60, "total_steps": 9217, "type": "complete"}
